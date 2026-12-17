@@ -70,3 +70,11 @@ If you use virtuoso-bridge in academic work, please cite:
 **Contact:** [arcadia16zzs@gmail.com](mailto:arcadia16zzs@gmail.com)
 
 **Personal homepage:** [tokenzhang.com](https://tokenzhang.com/)
+
+
+## 💾 Data Warning
+Make backup before upgrading versions.
+Corruption risk exists on custom operations.
+## 📄 License
+![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)
+[Apache-2.0](https://apache.org/licenses/LICENSE-2.0)
